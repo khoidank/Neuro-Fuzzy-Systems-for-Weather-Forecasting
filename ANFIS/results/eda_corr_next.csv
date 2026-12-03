@@ -1,0 +1,5 @@
+,corr_voi_T(t+1),autocorr_lag1
+meantemp,0.974,0.974
+humidity,-0.542,0.879
+wind_speed,0.286,0.436
+meanpressure,-0.868,0.975
