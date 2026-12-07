@@ -262,7 +262,7 @@ def main():
     print("\n=== BẢNG SO SÁNH HIỆU NĂNG CÁC MÔ HÌNH TRÊN TẬP TEST (°C) ===")
     print(comp_df.to_string(index=False))
 
-    comp_csv_path = "results/model_comparison_results.csv"
+    comp_csv_path = "results/metrics.csv"
     comp_df.to_csv(comp_csv_path, index=False)
     print(f"\n[OK] Đã xuất bảng so sánh hiệu năng: {comp_csv_path}")
 
